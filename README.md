@@ -73,7 +73,7 @@ streamlit run app.py
 (Add your screenshots here)
 
 ### Raw Dataset
-![Dataset](images/raw_dataset.png)
+![Dataset](images/raw_data.png)
 
 ### Dashboard
 ![Dashboard](images/ui.png)

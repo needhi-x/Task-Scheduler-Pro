@@ -1,0 +1,21 @@
+task_id,name,project,priority,deadline,duration,profit,status
+1,Design System UI,Frontend,8,12,4,180,pending
+2,Build REST API,Backend,10,15,6,300,pending
+3,Database Schema Design,Database,9,10,5,250,pending
+4,Authentication Module,Backend,10,9,3,220,pending
+5,Create Landing Page,Frontend,6,8,2,120,pending
+6,Setup CI/CD Pipeline,DevOps,9,14,5,260,pending
+7,Write Unit Tests,QA,7,16,4,150,pending
+8,API Integration,Backend,8,13,3,200,pending
+9,Performance Optimization,Backend,9,18,6,280,pending
+10,Security Audit,Security,10,11,4,320,pending
+11,Deploy to Cloud,DevOps,10,20,5,350,pending
+12,Mobile Responsive Fixes,Frontend,6,7,2,100,pending
+13,Logging System,Backend,7,17,3,140,pending
+14,Load Testing,QA,8,19,4,210,pending
+15,Monitoring Setup,DevOps,9,21,5,270,pending
+16,UI Animations,Frontend,5,6,3,90,pending
+17,Code Refactoring,Backend,8,22,6,240,pending
+18,API Documentation,Backend,6,23,2,110,pending
+19,Bug Fix Sprint,QA,7,24,4,160,pending
+20,Final Release Prep,DevOps,10,25,5,400,pending
